@@ -2,6 +2,8 @@
 
 Website booking treatment salon dengan CRUD treatment, booking, riwayat, dan endpoint pemeriksaan database `/health`.
 
+Preview Deployment - Lumiere Beauty Studio
+
 ## 1. Persiapan lokal
 
 Pastikan Node.js versi 20 atau lebih baru sudah terpasang.
